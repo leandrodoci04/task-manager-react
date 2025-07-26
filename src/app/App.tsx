@@ -1,10 +1,9 @@
+import AppRouter from './router.tsx';
+
 const App = () => {
+  return (
+    <AppRouter />
+  );
+};
 
-    return (
-        <>
-            <p>Ciao</p>
-        </>
-    )
-}
-
-export default App
+export default App;
