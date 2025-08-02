@@ -4,18 +4,32 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9677cfe-f727-4d5d-818f-40d4c48d22c1" name="Changes" comment="first draft of the pages needed">
-      <change afterPath="$PROJECT_DIR$/src/app/router.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/routes/+not-found.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/routes/app/_layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/routes/auth/_layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/routes/landing.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/components/ui/button.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/config/paths.ts" afterDir="false" />
+    <list default="true" id="b9677cfe-f727-4d5d-818f-40d4c48d22c1" name="Changes" comment="first draft of routing">
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Black.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Bold.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-ExtraBold.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-ExtraLight.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Light.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Medium.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Regular.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-SemiBold.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/fonts/DMSans-Thin.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/auth.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/fonts.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/images.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/App.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/router.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/router.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/routes/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/routes/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/routes/auth/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/routes/auth/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/routes/auth/login.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/routes/auth/login.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/routes/landing.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/routes/landing.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ui/button.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config/paths.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/paths.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tsconfig.app.json" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/vite.config.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +37,11 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GithubDefaultAccount">
@@ -39,27 +58,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/docil/Documents/projects/react/task-manager-react/public",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "prettierjs.PrettierConfiguration.Package": "C:\\Users\\docil\\Documents\\projects\\react\\task-manager-react\\node_modules\\prettier",
-    "ts.external.directory.path": "C:\\Users\\docil\\Documents\\projects\\react\\task-manager-react\\node_modules\\typescript\\lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;development&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/docil/Documents/projects/react/task-manager-react/src/assets/fonts&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;prettierjs.PrettierConfiguration.Package&quot;: &quot;C:\\Users\\docil\\Documents\\projects\\react\\task-manager-react\\node_modules\\prettier&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.vite&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\docil\\Documents\\projects\\react\\task-manager-react\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\docil\Documents\projects\react\task-manager-react\src\assets\fonts" />
       <recent name="C:\Users\docil\Documents\projects\react\task-manager-react\public" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -71,7 +93,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.26927.40" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.27812.50" />
       </set>
     </attachedChunks>
   </component>
@@ -83,7 +105,14 @@
       <option name="presentableId" value="Default" />
       <updated>1753533370290</updated>
       <workItem from="1753533371576" duration="6756000" />
-      <workItem from="1753545136081" duration="2394000" />
+      <workItem from="1753545136081" duration="3461000" />
+      <workItem from="1753548630914" duration="1362000" />
+      <workItem from="1753550043993" duration="1421000" />
+      <workItem from="1753904437901" duration="559000" />
+      <workItem from="1753905011161" duration="311000" />
+      <workItem from="1753959308033" duration="6825000" />
+      <workItem from="1754124626968" duration="4688000" />
+      <workItem from="1754129358077" duration="3418000" />
     </task>
     <task id="LOCAL-00001" summary="created project">
       <option name="closed" value="true" />
@@ -109,7 +138,15 @@
       <option name="project" value="LOCAL" />
       <updated>1753540177218</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="first draft of routing">
+      <option name="closed" value="true" />
+      <created>1753547568485</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1753547568485</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -118,6 +155,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="created project" />
     <MESSAGE value="first draft of the pages needed" />
-    <option name="LAST_COMMIT_MESSAGE" value="first draft of the pages needed" />
+    <MESSAGE value="first draft of routing" />
+    <option name="LAST_COMMIT_MESSAGE" value="first draft of routing" />
   </component>
 </project>

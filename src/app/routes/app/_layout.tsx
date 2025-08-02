@@ -1,10 +1,10 @@
-import * as React from 'react';
+import { Outlet } from 'react-router';
 
-const DashboardLayout = ({children}: {children: React.ReactNode}) => {
+const DashboardLayout = () => {
   return (
     <>
       <div>DashboardLayout</div>
-      {children}
+      <Outlet />
     </>
   );
 };
